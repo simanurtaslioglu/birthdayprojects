@@ -4,6 +4,10 @@ Sevdiklerinize özel, eğlenceli ve interaktif bir doğum günü sürprizi hazı
 
 Bu proje, kullanıcıların karşısına çıkan zarflardan iki tanesini seçerek içlerinde bulunan fotoğraf sürprizlerini keşfetmelerini sağlayan basit ve eğlenceli bir web uygulamasıdır.
 
+## 🎁 Project Preview
+
+![Birthday Surprise](birthday-surprise-readme.png)
+
 ## ✨ Proje Hakkında
 
 Doğum günü için hazırlanan bu web uygulamasında kullanıcı, başlangıç butonuna tıklayarak sürpriz oyununu başlatır. Ekranda rastgele sıralanmış 6 zarf görüntülenir. Kullanıcı bu zarflardan yalnızca 2 tanesini açabilir ve her zarfın içerisinde bir fotoğraf bulunur.
