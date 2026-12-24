@@ -66,3 +66,4 @@ JavaScript ile DOM manipülasyonu, olay yönetimi, rastgele içerik oluşturma v
 
 **💝 Sevdiklerinize küçük ama unutulmaz bir sürpriz hazırlayın!**
 
+**S|Code**
